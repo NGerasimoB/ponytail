@@ -1,0 +1,12 @@
+{
+  "repository": "DietrichGebert/ponytail",
+  "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+  "source_date": "2026-10-29T11:59:31Z",
+  "path": "skills/ponytail",
+  "adaptation_date": "2026-11-13",
+  "local_changes": [
+    "preserved local scope, output, ponytail marker and test discipline",
+    "integrated latest completeness and house-component guidance"
+  ],
+  "update_policy": "pinned source plus reviewed local adaptation; never run an upstream installer over this folder"
+}
